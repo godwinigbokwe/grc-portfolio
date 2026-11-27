@@ -3,6 +3,9 @@ My GRC work samples. Fictional data only.
 
 Work samples from the GRC Sage course. All data is fictional.
 ## About me
-[Two lines: who you are and what role you are aiming for.]
+
+
+1. My name is Godwin Igbokwe, an aspiring GRC analyst.
+2. I am aiming to gain hands-on industry experience to help me navigate the GRC space and community
 ## What is here
 Coming soon: quantified risk register (week 2)
